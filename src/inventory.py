@@ -67,7 +67,7 @@ class Inventory:
         """Найти позицию по имени."""
         if name not in self._items:
             raise UnknownItemError(name)
-        return self._items[ame]
+        return self._items[name]
 
     def total_value(self) -> float:
         """Суммарная стоимость склада, округлённая до 2 знаков."""
